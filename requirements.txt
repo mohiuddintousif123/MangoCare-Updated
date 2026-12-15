@@ -1,0 +1,8 @@
+streamlit==1.41.1
+tensorflow==2.16.1
+numpy<2
+Pillow>=10
+opencv-python-headless>=4.9,<5
+scikit-image>=0.22,<1
+scikit-learn>=1.4,<1.7
+joblib>=1.3
